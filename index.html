@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <!-- ===== Meta & SEO ===== -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manik Kapil — Data Analyst | Portfolio</title>
+  <meta name="description"
+    content="Manik Kapil is a Data Analyst based in the Greater Toronto Area, specializing in Python, SQL, Tableau, and Power BI. Bridging visual storytelling with data-driven insights.">
+  <meta name="keywords"
+    content="Manik Kapil, Data Analyst, BI Analyst, Python, SQL, Tableau, Power BI, Toronto, Portfolio">
+  <meta name="author" content="Manik Kapil">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Manik Kapil — Data Analyst | Portfolio">
+  <meta property="og:description"
+    content="Data Analyst based in the GTA. Turning raw data into clear, actionable narratives.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://manikkapil.com">
+  <meta property="og:image" content="assets/og-image.png">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Manik Kapil — Data Analyst">
+  <meta name="twitter:description"
+    content="Data Analyst based in the GTA. Turning raw data into clear, actionable narratives.">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📊</text></svg>">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- JSON-LD Person Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Manik Kapil",
+    "jobTitle": "Data Analyst",
+    "url": "https://manikkapil.com",
+    "email": "manikapil.ca@gmail.com",
+    "sameAs": [
+      "https://www.linkedin.com/in/manik-kapil",
+      "https://github.com/manikkapil"
+    ],
+    "alumniOf": [
+      {
+        "@type": "CollegeOrUniversity",
+        "name": "George Brown College"
+      },
+      {
+        "@type": "CollegeOrUniversity",
+        "name": "Durham College"
+      },
+      {
+        "@type": "CollegeOrUniversity",
+        "name": "Jaypee Institute of Information Technology"
+      }
+    ],
+    "knowsAbout": ["Data Analytics", "Python", "SQL", "Tableau", "Power BI", "Databricks"]
+  }
+  </script>
+</head>
+
+<body>
+  <!-- Skip to Main Content (Accessibility) -->
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+    <div class="container">
+      <a href="#" class="nav-logo" aria-label="Home">MK<span>.</span></a>
+
+      <ul class="nav-links" id="nav-links" role="menubar">
+        <li role="none"><a href="#about" role="menuitem">About</a></li>
+        <li role="none"><a href="#experience" role="menuitem">Experience</a></li>
+        <li role="none"><a href="#projects" role="menuitem">Projects</a></li>
+        <li role="none"><a href="#skills" role="menuitem">Skills</a></li>
+        <li role="none"><a href="#education" role="menuitem">Education</a></li>
+        <li role="none"><a href="https://drive.google.com/file/d/1hMNvQneJTjiyQzjcSpiNiK-pz6FW_h8E/view?usp=drive_link"
+            target="_blank" rel="noopener noreferrer" role="menuitem" class="nav-resume">Resume ↗</a></li>
+        <li role="none"><a href="#contact" role="menuitem">Contact</a></li>
+      </ul>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+    <div class="nav-overlay" id="nav-overlay"></div>
+  </nav>
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <main id="main">
+
+    <!-- ===== HERO SECTION ===== -->
+    <section class="hero" id="hero" aria-label="Introduction">
+      <div class="container">
+        <div class="hero-content">
+          <p class="hero-greeting">Hello, I'm</p>
+          <h1 class="hero-name">Manik Kapil</h1>
+          <div class="hero-title-wrapper" aria-label="Data Analyst, BI Analyst, Data Scientist">
+            <span>I'm a </span>
+            <span class="typed-text" id="typed-text"></span>
+            <span class="cursor" aria-hidden="true"></span>
+          </div>
+          <p class="hero-description">
+            I see data the way a photographer sees light, it's all about finding the right frame to reveal the story.
+            From cleaning messy datasets to building executive dashboards, I turn raw numbers into narratives that drive
+            decisions.
+          </p>
+          <div class="hero-cta">
+            <a href="#contact" class="btn btn-primary" id="hero-cta-contact">Let's Talk</a>
+            <a href="#projects" class="btn btn-outline" id="hero-cta-resume">View My Work</a>
+          </div>
+        </div>
+        <div class="hero-image">
+          <div class="hero-photo-wrapper">
+            <img src="assets/profile.jpg" alt="Manik Kapil — Data Analyst" class="hero-photo" loading="eager"
+              onerror="this.style.display='none'; this.parentElement.innerHTML += '<div style=&quot;width:100%;height:100%;border-radius:50%;background:linear-gradient(135deg,#E8533F,#12151E);display:flex;align-items:center;justify-content:center;font-size:5rem;font-weight:800;color:#fff;border:3px solid #E8533F;box-shadow:0 0 40px rgba(232,83,63,0.25)&quot;>MK</div>'">
+          </div>
+        </div>
+      </div>
+
+      <!-- Tech Marquee Strip -->
+      <div class="hero-tech-strip" aria-hidden="true">
+        <div class="tech-strip-track">
+          <span>Python</span>
+          <span>SQL</span>
+          <span>Tableau</span>
+          <span>Power BI</span>
+          <span>Databricks</span>
+          <span>Looker</span>
+          <span>Excel</span>
+          <span>Power Query</span>
+          <span>Machine Learning</span>
+          <span>Gen-AI</span>
+          <span>RAG</span>
+          <span>Docker</span>
+          <span>LangChain</span>
+          <span>MySQL</span>
+          <!-- Duplicate for seamless loop -->
+          <span>Python</span>
+          <span>SQL</span>
+          <span>Tableau</span>
+          <span>Power BI</span>
+          <span>Databricks</span>
+          <span>Looker</span>
+          <span>Excel</span>
+          <span>Power Query</span>
+          <span>Machine Learning</span>
+          <span>Gen-AI</span>
+          <span>RAG</span>
+          <span>Docker</span>
+          <span>LangChain</span>
+          <span>MySQL</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT SECTION ===== -->
+    <section class="about" id="about" aria-label="About me">
+      <div class="container">
+        <!-- Left: Services/Specialties -->
+        <div class="about-services">
+          <div class="service-item reveal">
+            <div class="service-icon" aria-hidden="true">📊</div>
+            <div>
+              <h4>Data Analytics & Reporting</h4>
+            </div>
+          </div>
+          <div class="service-item reveal reveal-delay-1">
+            <div class="service-icon" aria-hidden="true">⚙️</div>
+            <div>
+              <h4>Process Automation</h4>
+            </div>
+          </div>
+          <div class="service-item reveal reveal-delay-2">
+            <div class="service-icon" aria-hidden="true">📈</div>
+            <div>
+              <h4>Dashboard Design</h4>
+            </div>
+          </div>
+          <div class="service-item reveal reveal-delay-2">
+            <div class="service-icon" aria-hidden="true">📈</div>
+            <div>
+              <h4>RAG Chatbots</h4>
+            </div>
+          </div>
+          <div class="service-item reveal reveal-delay-3">
+            <div class="service-icon" aria-hidden="true">🤖</div>
+            <div>
+              <h4>AI & Machine Learning</h4>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: About Text -->
+        <div class="about-text reveal">
+          <span class="section-label">About Me</span>
+          <h2 class="section-title">Beyond the Spreadsheet</h2>
+          <p>
+            My journey into data started behind a camera lens. As a photographer and videographer, I learned that every
+            great story depends on how you frame it. The angle you choose, the details you highlight, the noise you
+            cut.
+            Turns out, data analysis isn't so different.
+          </p>
+          <p>
+            Today, I bring that same discipline to structuring data, cleaning it, and surfacing the hidden narratives
+            of business performance, customer behaviour, and operational growth. Whether it's building automated
+            reconciliation models, designing executive dashboards, or optimizing queries across large-scale datasets,
+            I focus on turning complexity into clarity.
+          </p>
+
+          <!-- Stats Row -->
+          <div class="stats-row">
+            <div class="stat-item reveal reveal-delay-1">
+              <div class="stat-number">
+                <span class="counter" data-target="5">0</span>
+                <span class="accent">+</span>
+              </div>
+              <div class="stat-label">Years Experience</div>
+            </div>
+            <div class="stat-item reveal reveal-delay-2">
+              <div class="stat-number">
+                <span class="counter" data-target="4">0</span>
+                <span class="accent"></span>
+              </div>
+              <div class="stat-label">Companies</div>
+            </div>
+            <div class="stat-item reveal reveal-delay-3">
+              <div class="stat-number">
+                <span class="counter" data-target="40">0</span>
+                <span class="accent">%+</span>
+              </div>
+              <div class="stat-label">Efficiency Gains</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== EXPERIENCE SECTION ===== -->
+    <section class="experience" id="experience" aria-label="Work experience">
+      <div class="experience-header">
+        <span class="section-label reveal">Professional Experience</span>
+        <h2 class="section-title reveal">Where I've Worked</h2>
+        <p class="section-subtitle reveal">A timeline of roles that shaped my analytical craft from enterprise systems
+          to emerging tech startups.</p>
+      </div>
+
+      <div class="timeline">
+        <!-- CIBC -->
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <span class="timeline-date">Sep 2024 — May 2025</span>
+          <div class="timeline-card">
+            <h3>Business Systems Analyst - Vendor Governance</h3>
+            <div class="company">CIBC</div>
+            <div class="location">Toronto, ON</div>
+            <p>
+              At one of Canada's Big Five banks, I designed end-to-end analytical workflows that cut manual reporting
+              effort
+              by 40%. I built executive-facing dashboards to track cost optimisation and vendor billing anomalies across
+              $1M+ contractual agreements, while partnering with cross-functional stakeholders to define data-backed
+              KPIs
+              that improved SLA visibility and compliance tracking.
+            </p>
+            <div class="timeline-tags">
+              <span class="timeline-tag">Python</span>
+              <span class="timeline-tag">Excel</span>
+              <span class="timeline-tag">KPI Design</span>
+              <span class="timeline-tag">SLA Monitoring</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Best Western -->
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <span class="timeline-date">Jun 2023 — Present</span>
+          <div class="timeline-card">
+            <h3>Auditor — Operations Analyst</h3>
+            <div class="company">Best Western Plus Hotel & Conference Centre</div>
+            <div class="location">Oshawa, ON</div>
+            <p>
+              I built automated Excel-based reconciliation models using VBA and Power Query to consolidate performance
+              metrics across revenue streams. These models slashed audit cycle time by 35%, enabling data-driven pricing
+              decisions supported by structured reports on revenue trends and booking efficiency.
+            </p>
+            <div class="timeline-tags">
+              <span class="timeline-tag">Excel VBA</span>
+              <span class="timeline-tag">Power Query</span>
+              <span class="timeline-tag">Financial Analysis</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- ElectriFuel -->
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <span class="timeline-date">Sep 2021 — Jan 2023</span>
+          <div class="timeline-card">
+            <h3>Business Intelligence Analyst</h3>
+            <div class="company">ElectriFuel Private Limited</div>
+            <div class="location">Greater Delhi Area</div>
+            <p>
+              In the fast-moving EV space, I analysed battery management and charging infrastructure data to surface
+              operational inefficiencies. I built interactive Tableau dashboards highlighting charging efficiency and
+              fault trends, and automated the data cleaning and aggregation pipelines to enable scalable, sensor-level
+              analytics.
+            </p>
+            <div class="timeline-tags">
+              <span class="timeline-tag">Tableau</span>
+              <span class="timeline-tag">Data Pipelines</span>
+              <span class="timeline-tag">EV Analytics</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cognizant -->
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <span class="timeline-date">Oct 2019 — Jul 2021</span>
+          <div class="timeline-card">
+            <h3>Programmer Analyst</h3>
+            <div class="company">Cognizant</div>
+            <div class="location">Kolkata, India</div>
+            <p>
+              My career started at one of the world's largest IT services firms, where I optimised MySQL queries for
+              large-scale datasets, optimising SQL queries and boosting retrieval speeds by 25%. I conducted root cause
+              analysis within Oracle
+              Retail systems and built Tableau dashboards that reduced incident turnaround time by 20%.
+            </p>
+            <div class="timeline-tags">
+              <span class="timeline-tag">MySQL</span>
+              <span class="timeline-tag">Oracle Retail Software Suite</span>
+              <span class="timeline-tag">Tableau</span>
+              <span class="timeline-tag">RCA</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PROJECTS SECTION ===== -->
+    <section class="projects" id="projects" aria-label="Projects">
+      <div class="projects-header">
+        <span class="section-label reveal">Projects</span>
+        <h2 class="section-title reveal">Featured Work</h2>
+        <p class="section-subtitle reveal">Real-world problems I've solved with data, automation, and visualisation.</p>
+      </div>
+
+      <div class="projects-grid">
+        <!-- Project 1: EV Battery Dashboard -->
+        <div class="project-card reveal">
+          <div class="project-preview" aria-hidden="true">🔋</div>
+          <div class="project-info">
+            <h3>GoodPulse - An E-Commerce Retention Case Study</h3>
+            <p>
+              Built a production-grade analytics pipeline on Amazon S3 and Databricks, applying a Medallion Architecture
+              to transform raw Olist e-commerce data into three Gold layer analytical tables.
+              Designed an RFM customer segmentation model classifying 93K customers, conducted cohort retention
+              analysis across 9 acquisition cohorts, and developed 4 KPIs tied to business OKRs, identifying $4.9M in
+              dormant High Value revenue and quantifying $213K in incremental revenue opportunity from a loyalty
+              programme.
+              Delivered an executive Looker dashboard and a full strategic report with a prioritised 12-month action
+              roadmap.
+            </p>
+            <div class="project-tags">
+              <span class="project-tag">Amazon S3</span>
+              <span class="project-tag">Databricks</span>
+              <span class="project-tag">Delta Lake</span>
+              <span class="project-tag">PySpark</span>
+              <span class="project-tag">MySQL</span>
+              <span class="project-tag">Looker Studio</span>
+              <span class="project-tag">RFM Segmentation</span>
+              <span class="project-tag">Cohort Analysis</span>
+              <span class="project-tag">KPIs</span>
+              <span class="project-tag">Data Pipelines</span>
+              <span class="project-tag">Executive Dashboard</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/Manik-Kapil/GoodPulse-CustomerRetentionCaseStudy" class="btn btn-primary"
+                aria-label="View EV Battery Dashboard project">View Project</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2: Automated Financial Reconciliation -->
+        <div class="project-card reveal reveal-delay-1">
+          <div class="project-preview" aria-hidden="true">💰</div>
+          <div class="project-info">
+            <h3>PaperTalk - Chat with your documents, freely!</h3>
+            <p>
+              An enterprise-grade RAG Retrieval System capable of ingesting multi-format unstructured data (PDF, TXT,
+              CSV) to perform context-aware Q&A using OpenAI and Qdrant Vector Database.
+            </p>
+            <div class="project-tags">
+              <span class="project-tag">Python</span>
+              <span class="project-tag">FastAPI</span>
+              <span class="project-tag">Qdrant</span>
+              <span class="project-tag">OpenAI</span>
+              <span class="project-tag">LangChain</span>
+              <span class="project-tag">Docker</span>
+              <span class="project-tag">LangSmith</span>
+              <span class="project-tag">Github Actions</span>
+              <span class="project-tag">Vector Databases</span>
+              <span class="project-tag">AWS AppRunner</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/Manik-Kapil/PaperTalk" class="btn btn-primary"
+                aria-label="View Financial Reconciliation project">View Project</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3: CIBC KPI Dashboard -->
+        <div class="project-card reveal reveal-delay-2">
+          <div class="project-preview" aria-hidden="true">🏦</div>
+          <div class="project-info">
+            <h3>Covishield - Predictive Measures for it's Mitigation</h3>
+            <p>
+              Developed a unsupervised ML model to predict the spread of COVID-19 and identify potential hotspots.
+              Thereafter, I used FourSquare API to gather real-time geolocation data to identify potential hotels as
+              isolation centers and restaurants as food banks.
+            </p>
+            <div class="project-tags">
+              <span class="project-tag">Python</span>
+              <span class="project-tag">Unsupervised Learning</span>
+              <span class="project-tag">API Integration</span>
+              <span class="project-tag">Scikit-Learn</span>
+              <span class="project-tag">Matplotlib</span>
+              <span class="project-tag">Seaborn</span>
+              <span class="project-tag">Tableau</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/Manik-Kapil/CoviShield-Predictive-Measures-for-COVID-19-Community-Transmission"
+                class="btn btn-primary" aria-label="View CIBC KPI Dashboard project">View Project</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SKILLS SECTION ===== -->
+    <section class="skills" id="skills" aria-label="Skills and technologies">
+      <div class="skills-header">
+        <span class="section-label reveal">Skills</span>
+        <h2 class="section-title reveal">Tech Stack & Tools</h2>
+        <p class="section-subtitle reveal">Technologies and tools I work with on a daily basis.</p>
+      </div>
+
+      <div class="skills-categories">
+        <!-- Languages & Scripting -->
+        <div class="skill-category reveal">
+          <h3><span class="cat-icon" aria-hidden="true">💻</span> Languages & Scripting</h3>
+          <div class="skill-tiles">
+            <span class="skill-tile">Python</span>
+            <span class="skill-tile">SQL</span>
+            <span class="skill-tile">MySQL</span>
+            <span class="skill-tile">Excel VBA</span>
+            <span class="skill-tile">R</span>
+          </div>
+        </div>
+
+        <!-- Visualization -->
+        <div class="skill-category reveal reveal-delay-1">
+          <h3><span class="cat-icon" aria-hidden="true">📊</span> Visualization</h3>
+          <div class="skill-tiles">
+            <span class="skill-tile">Tableau</span>
+            <span class="skill-tile">Power BI</span>
+            <span class="skill-tile">Excel Charts</span>
+            <span class="skill-tile">Matplotlib</span>
+            <span class="skill-tile">Looker Studio</span>
+          </div>
+        </div>
+
+        <!-- Databases & Cloud -->
+        <div class="skill-category reveal reveal-delay-2">
+          <h3><span class="cat-icon" aria-hidden="true">🗄️</span> Databases & Cloud</h3>
+          <div class="skill-tiles">
+            <span class="skill-tile">MySQL</span>
+            <span class="skill-tile">Databricks</span>
+            <span class="skill-tile">Oracle</span>
+            <span class="skill-tile">Vector DBs</span>
+          </div>
+        </div>
+
+        <!-- Tools & Platforms -->
+        <div class="skill-category reveal reveal-delay-3">
+          <h3><span class="cat-icon" aria-hidden="true">🛠️</span> Tools & Platforms</h3>
+          <div class="skill-tiles">
+            <span class="skill-tile">Power Query</span>
+            <span class="skill-tile">Docker</span>
+            <span class="skill-tile">LangChain</span>
+            <span class="skill-tile">Git</span>
+            <span class="skill-tile">Jupyter</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== EDUCATION SECTION ===== -->
+    <section class="education" id="education" aria-label="Education">
+      <div class="education-header">
+        <span class="section-label reveal">Education</span>
+        <h2 class="section-title reveal">Academic Background</h2>
+        <p class="section-subtitle reveal">From engineering fundamentals to applied AI — a continuous learning path.</p>
+      </div>
+
+      <div class="education-grid">
+        <!-- George Brown -->
+        <div class="education-card reveal">
+          <div class="education-icon" aria-hidden="true">🎓</div>
+          <h3>Graduate Certificate in Applied Artificial Intelligence and Solutions Development</h3>
+          <div class="school">George Brown College</div>
+          <p class="edu-date">Jan 2024 — Dec 2024</p>
+        </div>
+
+        <!-- Durham -->
+        <div class="education-card reveal reveal-delay-1">
+          <div class="education-icon" aria-hidden="true">📐</div>
+          <h3>Graduate Certificate in Data Analytics for Business Decision Making</h3>
+          <div class="school">Durham College</div>
+          <p class="edu-date">Apr 2023 — Dec 2023</p>
+        </div>
+
+        <!-- JIIT -->
+        <div class="education-card reveal reveal-delay-2">
+          <div class="education-icon" aria-hidden="true">⚡</div>
+          <h3>Bachelor of Technology, Electronics & Communications Engineering</h3>
+          <div class="school">Jaypee Institute of Information Technology</div>
+          <p class="edu-date">Jul 2015 — May 2019</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT SECTION ===== -->
+    <section class="contact" id="contact" aria-label="Contact me">
+      <div class="container">
+        <div class="contact-info reveal">
+          <span class="section-label">Contact</span>
+          <h2>Have a project?<br>Let's talk.</h2>
+          <p>
+            I'm always open to discussing new opportunities, data challenges, or just a good conversation
+            about the intersection of analytics and storytelling.
+          </p>
+          <div class="contact-links">
+            <a href="mailto:manikkapil.ca@gmail.com" class="contact-link" id="contact-email">
+              <span class="link-icon" aria-hidden="true">✉️</span>
+              <span>manikkapil.ca@gmail.com</span>
+            </a>
+            <a href="https://www.linkedin.com/in/manik-kapil" target="_blank" rel="noopener noreferrer"
+              class="contact-link" id="contact-linkedin">
+              <span class="link-icon" aria-hidden="true">🔗</span>
+              <span>linkedin.com/in/manik-kapil</span>
+            </a>
+            <a href="https://github.com/manikkapil" target="_blank" rel="noopener noreferrer" class="contact-link"
+              id="contact-github">
+              <span class="link-icon" aria-hidden="true">💻</span>
+              <span>github.com/manikkapil</span>
+            </a>
+          </div>
+        </div>
+
+        <form class="contact-form reveal" id="contact-form" action="https://formspree.io/f/xyzgolkn" method="POST"
+          aria-label="Contact form">
+          <div class="form-group">
+            <input type="text" name="name" id="form-name" placeholder="Name" required aria-label="Your name"
+              autocomplete="name">
+          </div>
+          <div class="form-group">
+            <input type="email" name="email" id="form-email" placeholder="Email" required aria-label="Your email"
+              autocomplete="email">
+          </div>
+          <div class="form-group">
+            <textarea name="message" id="form-message" placeholder="Message" required
+              aria-label="Your message"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" id="form-submit">
+            <span>Send Message</span>
+            <span aria-hidden="true">→</span>
+          </button>
+          <div class="form-status" id="form-status" role="alert" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-name">Manik Kapil<span>.</span></div>
+        <div class="footer-social">
+          <a href="mailto:manikkapil.ca@gmail.com" class="social-link" aria-label="Email Manik Kapil">
+            <!-- Email SVG icon -->
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
+            </svg>
+          </a>
+          <a href="https://github.com/manik-kapil" target="_blank" rel="noopener noreferrer" class="social-link"
+            aria-label="GitHub profile">
+            <!-- GitHub SVG icon -->
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.43 9.8 8.21 11.39.6.11.79-.26.79-.58v-2.23c-3.34.73-4.03-1.41-4.03-1.41-.55-1.39-1.34-1.76-1.34-1.76-1.09-.75.08-.73.08-.73 1.21.08 1.85 1.24 1.85 1.24 1.07 1.84 2.81 1.31 3.5 1 .11-.78.42-1.31.76-1.61-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 016.02 0c2.28-1.55 3.29-1.23 3.29-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.19.69.8.58C20.57 21.8 24 17.31 24 12c0-6.63-5.37-12-12-12z" />
+            </svg>
+          </a>
+          <a href="https://www.linkedin.com/in/manik-kapil" target="_blank" rel="noopener noreferrer"
+            class="social-link" aria-label="LinkedIn profile">
+            <!-- LinkedIn SVG icon -->
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 110-4.13 2.06 2.06 0 010 4.13zm1.78 13.02H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z" />
+            </svg>
+          </a>
+        </div>
+        <p class="footer-copy">Designed with ☕ and curiosity. &copy; 2025 Manik Kapil. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== JavaScript ===== -->
+  <script src="js/main.js"></script>
+</body>
+
+</html>
